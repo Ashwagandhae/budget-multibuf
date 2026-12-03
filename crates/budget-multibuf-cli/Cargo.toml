@@ -1,0 +1,10 @@
+[package]
+name = "budget-multibuf-cli"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+anyhow = "1.0.105"
+argh = "0.1.19"
+budget-multibuf-core = { path = "../budget-multibuf-core" }
+palate = "0.3.9"
